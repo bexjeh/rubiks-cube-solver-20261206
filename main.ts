@@ -10,8 +10,8 @@
 // two-phase search tree differs per view, so the best of six is shorter than any one.
 // The search budget is a deterministic node count, never the wall clock, so two
 // executions write the same bytes. A second, deeper pass revisits only cubes whose best
-// solution is still 20 moves or longer. Total budget: at most 510M search nodes for a
-// set of 10, about 23 seconds on the test machine, inside the 60-second wall.
+// solution is still 20 moves or longer. Total budget: at most 408M search nodes for a
+// set of 10, about 19 seconds on the test machine, inside the 60-second wall.
 //
 //   node main.ts   (MAKEFUN_INPUT_DIR and MAKEFUN_OUTPUT_DIR override /input and /output)
 import { mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -27,8 +27,8 @@ const O = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 const AXES = [null, rotMatrix('x', 1), rotMatrix('z', 1)];
 const D1_MAX = 12;
 const MAX_LENGTH = 22;
-const PASS1_NODES = 5_000_000;
-const PASS2_NODES = 10_000_000;
+const PASS1_NODES = 4_000_000;
+const PASS2_NODES = 8_000_000;
 const PASS2_THRESHOLD = 20;
 
 /** Solve one viewed cube; returns the moves on the original cube, or null. */

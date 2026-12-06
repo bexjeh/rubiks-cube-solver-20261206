@@ -31,7 +31,7 @@ is always answered.
 |---|---|---|
 | Solutions (moves) | 22, 22, 22, 22, 20, 22, 22, 22, 22, 21 | 19, 20, 19, 19, 19, 19, 20, 19, 20, 16 |
 | Practice-set score | ~585,000 | **705,768** |
-| Wall time (10 cubes) | ~2 s | ~23 s (limit 60 s) |
+| Wall time (10 cubes) | ~2 s | ~19 s (limit 60 s) |
 
 The score is `1000 × mean` of per-instance points, where a solved instance earns
 `200 + 800 × (par/moves)²` and `par` is the scramble length minus two. The house
